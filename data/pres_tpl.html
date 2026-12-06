@@ -1,0 +1,141 @@
+<template id="pres-tpl">
+<div class="pres" role="dialog" aria-modal="true" aria-labelledby="pres-t" aria-describedby="pres-d" tabindex="-1" data-pres>
+  <div class="pres__bg" aria-hidden="true"><i class="pres__glow"></i></div>
+  <header class="pres__top">
+    <p class="pres__t" id="pres-t"><span class="pres__brand">Рослик за&nbsp;минуту</span><b data-pres-chap>Глава 1 из 8 · Привет</b></p>
+    <p class="sr" id="pres-d">Презентация сайта: 8&nbsp;глав, около минуты. Пробел&nbsp;— пауза, стрелки влево и&nbsp;вправо&nbsp;— главы, Esc&nbsp;— закрыть.</p>
+    <button class="pres__x" type="button" data-pres-close aria-label="Закрыть презентацию (Esc)"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+  </header>
+
+  <div class="pres__stage">
+    <div class="pres__host" aria-hidden="true">
+      <div class="pres__fly" data-pres-fly>
+        <i class="pres__shadow" data-pres-shadow></i>
+        <div class="pres__hop" data-pres-hop><div class="pres__talk" data-pres-talk>
+          <img class="pf" data-p="neutral" src="img/hero/neutral.webp" alt="" width="374" height="720" decoding="async">
+          <img class="pf" data-p="left" src="img/hero/left.webp" alt="" width="374" height="720" decoding="async">
+          <img class="pf" data-p="right" src="img/hero/right.webp" alt="" width="374" height="720" decoding="async">
+          <img class="pf" data-p="blink" src="img/hero/blink.webp" alt="" width="374" height="720" decoding="async">
+          <img class="pf" data-p="wink" src="img/hero/wink.webp" alt="" width="374" height="720" decoding="async">
+          <img class="pf" data-p="wave" src="img/hero/wave.webp" alt="" width="374" height="720" decoding="async">
+          <img class="pf" data-p="jump" src="img/hero/jump.webp" alt="" width="374" height="720" decoding="async">
+          <img class="pf" data-p="laugh" src="img/hero/laugh.webp" alt="" width="374" height="720" decoding="async">
+          <img class="pf pf--v" data-p="offer" src="img/v19/r_offer_s.webp" alt="" width="437" height="900" decoding="async">
+          <img class="pf pf--v" data-p="idea" src="img/v19/r_idea_s.webp" alt="" width="505" height="900" decoding="async">
+          <img class="pf pf--v" data-p="think" src="img/v19/r_think_s.webp" alt="" width="435" height="900" decoding="async">
+        </div></div>
+      </div>
+      <div class="pres__fl" data-pres-fl></div>
+    </div>
+
+    <div class="pres__canvas">
+      <!-- 1. Привет -->
+      <section class="ps ps--hello" data-scene="hello" aria-hidden="true">
+        <div class="pv pcontest" data-v="contest" data-a="pop">
+          <span class="pcontest__logos"><img src="img/logos/x5_w.svg" alt="X5" width="62" height="42"></span>
+          <span class="pcontest__k">Конкурс</span>
+          <span class="pcontest__t">«Вайбкодинг добрых дел»</span>
+        </div>
+        <div class="pv psite" data-v="site" data-a="up">
+          <span class="psite__bar" aria-hidden="true"><i></i><i></i><i></i><span>добрая-смена · концепт</span></span>
+          <span class="psite__body">
+            <svg class="psite__sun" aria-hidden="true"><use href="#i-sun"/></svg>
+            <b>Добрая смена</b>
+            <span>Подработка в&nbsp;X5 + доброе дело + карточки</span>
+          </span>
+        </div>
+        <div class="pv ppill ppill--lime" data-v="concept" data-a="pop">Концепт для&nbsp;конкурса</div>
+      </section>
+
+      <!-- 2. Что это -->
+      <section class="ps ps--what" data-scene="what" aria-hidden="true">
+        <div class="pv papp" data-v="jobs" data-a="left"><img src="img/st/phone_s.webp" alt="" width="149" height="192"><span><b>X5&nbsp;Jobs</b>подработка в&nbsp;X5&nbsp;— уже есть</span></div>
+        <figure class="pv pscene" data-v="courier" data-a="up"><img src="img/v19/sc_courier_s.webp" alt="" width="800" height="450"><figcaption>Курьер</figcaption></figure>
+        <figure class="pv pscene" data-v="picker" data-a="up"><img src="img/v19/sc_picker_s.webp" alt="" width="800" height="450"><figcaption>Сборщик</figcaption></figure>
+        <div class="pv pchains" data-v="chains" data-a="pop"><span>«Пятёрочка»</span><span>«Перекрёсток»</span><span>«Чижик»</span></div>
+        <div class="pv pfact" data-v="orders" data-a="up"><b>170,1&nbsp;млн</b><span>онлайн-заказов X5 за&nbsp;2025&nbsp;— работа уже есть</span><small>источник: X5, итоги IV кв. 2025</small></div>
+      </section>
+
+      <!-- 3. Оплата -->
+      <section class="ps ps--pay" data-scene="pay" aria-hidden="true">
+        <div class="pv pbig" data-v="p100" data-a="pop"><b>100&nbsp;%</b><span>оплаты за&nbsp;смену&nbsp;— ваши</span></div>
+        <div class="pv pchip" data-v="nohold" data-a="left"><img src="img/st/wallet_s.webp" alt="" width="182" height="192"><span><b>Без удержаний</b>сайт не принимает и не делит ваши деньги</span></div>
+        <div class="pv pflow" data-v="optional" data-a="up"><span class="pflow__a">Помочь фонду «Выручаем»</span><svg aria-hidden="true"><use href="#i-arrow"/></svg><span class="pflow__b">только по&nbsp;желанию, сами на&nbsp;сайте фонда</span></div>
+      </section>
+
+      <!-- 4. Карты за дела -->
+      <section class="ps ps--deeds" data-scene="deeds" aria-hidden="true">
+        <div class="pv ppush" data-v="push" data-a="down"><span class="ppush__ico" aria-hidden="true"><img src="img/logos/x5.svg" alt="" width="30" height="20"></span><span class="ppush__txt"><span class="ppush__top"><b>X5&nbsp;Jobs</b> сейчас <span class="demo-badge demo-badge--dark">Демо</span></span>Смена завершена. Ваш код: <b class="nw">DS-7F3K-29</b></span></div>
+        <div class="pv pcard" data-v="deedcard" data-a="flip">
+          <span class="pcard__in">
+            <span class="pcard__back"><img src="img/v19/card_back_s.webp" alt="" width="400" height="600"></span>
+            <span class="pcard__front gc" data-rarity="common"><span class="gc__body"><img src="img/cards/c1_common_first_s.webp" alt="" width="384" height="576"><i class="gc__fx"></i></span></span>
+          </span>
+        </div>
+        <div class="pv pcond" data-v="cond" data-a="right">
+          <p class="pcond__k">Карта «За&nbsp;дела»</p>
+          <ul>
+            <li><b>Первая смена</b><span>● Рослик</span></li>
+            <li><b>Ночная смена</b><span>★ Совушка</span></li>
+            <li><b>10&nbsp;смен</b><span>★ Нюша</span></li>
+          </ul>
+          <p class="pcond__n">Условие видно заранее&nbsp;— не&nbsp;случайно</p>
+        </div>
+      </section>
+
+      <!-- 5. Паки -->
+      <section class="ps ps--packs" data-scene="packs" aria-hidden="true">
+        <div class="pv pbooster" data-v="booster" data-a="pop"><img src="img/v19/booster_front_sh.webp" alt="" width="492" height="642"></div>
+        <div class="pv pfan" data-v="fan" data-a="fan">
+          <span class="gc" data-rarity="common"><span class="gc__body"><img src="img/cards/p01_s.webp" alt="" width="384" height="576"><i class="gc__fx"></i></span></span>
+          <span class="gc" data-rarity="uncommon"><span class="gc__body"><img src="img/cards/p04_s.webp" alt="" width="384" height="576"><i class="gc__fx"></i></span></span>
+          <span class="gc" data-rarity="rare"><span class="gc__body"><img src="img/cards/p07_s.webp" alt="" width="384" height="576"><i class="gc__fx"></i></span></span>
+        </div>
+        <div class="pv pchip pchip--age" data-v="age18" data-a="right"><b class="pchip__tag">18+</b><span><b>Состав&nbsp;— сюрприз</b>шансы редкостей видны до&nbsp;открытия <span class="demo-badge demo-badge--dark">Демо</span></span></div>
+        <div class="pv pchip pchip--age" data-v="age1617" data-a="right"><b class="pchip__tag">16–17</b><span><b>Без&nbsp;шансов</b>состав пака известен заранее</span></div>
+        <div class="pv ppill ppill--lime" data-v="nobuy" data-a="pop">Купить нельзя&nbsp;— только заработать</div>
+      </section>
+
+      <!-- 6. Помочь без смены -->
+      <section class="ps ps--help" data-scene="help" aria-hidden="true">
+        <figure class="pv pscene pscene--big" data-v="korzina" data-a="up"><img src="img/v19/sc_korzina_s.webp" alt="" width="800" height="450"><figcaption>Волонтёром на&nbsp;«Корзину доброты»</figcaption></figure>
+        <div class="pv pcard pcard--sm" data-v="mitten" data-a="pop"><span class="gc" data-rarity="uncommon"><span class="gc__body"><img src="img/cards/c3_uncommon_hands_s.webp" alt="" width="384" height="576"><i class="gc__fx"></i></span></span></div>
+        <div class="pv pfund" data-v="fund" data-a="right"><img src="img/logos/vyruchaem.svg" alt="Фонд «Выручаем»" width="150" height="33"><span>Перевод&nbsp;— на&nbsp;сайте фонда, с&nbsp;меткой <b>«Добрая смена»</b></span></div>
+        <div class="pv pfact" data-v="kz120" data-a="up"><b>~120&nbsp;т</b><span>продуктов собрала «Корзина доброты» в&nbsp;октябре 2026</span><small>источник: выручаем.рф</small></div>
+      </section>
+
+      <!-- 7. Кому выгодно -->
+      <section class="ps ps--win" data-scene="win" aria-hidden="true">
+        <div class="pv pwin pwin--x5" data-v="wx5" data-a="up"><img src="img/st/rocket_s.webp" alt="" width="56" height="56"><p class="pwin__who">X5</p><b>Люди на&nbsp;сменах</b><span>новые курьеры и&nbsp;сборщики, удержание вехами</span></div>
+        <div class="pv pwin" data-v="wyou" data-a="up"><img src="img/st/coins_s.webp" alt="" width="56" height="56"><p class="pwin__who">Вам</p><b>Подработка и&nbsp;коллекция</b><span>100&nbsp;% оплаты, карточки, доброе дело по&nbsp;желанию</span></div>
+        <div class="pv pwin" data-v="wfund" data-a="up"><img src="img/st/hands_heart_s.webp" alt="" width="56" height="56"><p class="pwin__who">Фонду</p><b>Волонтёры и&nbsp;переводы</b><span>необязательные, с&nbsp;меткой «Добрая смена»</span></div>
+        <div class="pv pperk" data-v="perk" data-a="pop"><img src="img/st/tea_s.webp" alt="" width="48" height="48"><span><b>Кофе или&nbsp;баллы X5 Клуба за&nbsp;карты?</b> Пока идея концепта: кешбэк на&nbsp;кофе в&nbsp;«Пакете» и&nbsp;баллы X5 Клуба уже есть, а&nbsp;связки с&nbsp;картами нет</span><span class="demo-badge demo-badge--dark">Демо</span></div>
+      </section>
+
+      <!-- 8. Дальше -->
+      <section class="ps ps--cta" data-scene="cta" aria-hidden="true">
+        <div class="pv phonest" data-v="honest" data-a="pop"><img src="img/st/contract_s.webp" alt="" width="56" height="56"><span><b>Это концепт для&nbsp;конкурса.</b> Договорённостей с&nbsp;X5 и&nbsp;фондом «Выручаем» пока нет.</span></div>
+        <div class="pv pcta on-dark" data-v="cta" data-a="up">
+          <a class="btn btn--primary" href="https://x5staff.ru/" target="_blank" rel="noopener">Найти смену в&nbsp;X5&nbsp;Jobs</a>
+          <button class="btn btn--secondary" type="button" data-pres-go="#pomoch">Помочь без&nbsp;смены</button>
+          <button class="btn btn--secondary" type="button" data-pres-go="#chto">Смотреть сайт</button>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="pres__sub" data-pres-subwrap><p class="pres__line" aria-live="polite" data-pres-sub></p></div>
+
+  <div class="pres__ctl">
+    <button class="pbtn pbtn--main" type="button" data-pres-play aria-label="Пауза"><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/></svg><svg class="i-again" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7 7 0 1 0 2.1-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M5 4v4h4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button class="pbtn" type="button" data-pres-replay aria-label="Сначала"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12a7 7 0 1 0 2.1-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M5 4v4h4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <div class="pres__prog">
+      <div class="pres__track" aria-hidden="true"><i data-pres-fill></i></div>
+      <ol class="pres__dots" data-pres-dots aria-label="Главы"></ol>
+    </div>
+    <span class="pres__time" data-pres-time aria-hidden="true">0:00 / 1:00</span>
+    <button class="pbtn pbtn--txt" type="button" data-pres-cc aria-pressed="true">Субтитры</button>
+    <button class="pbtn pbtn--txt" type="button" data-pres-sound aria-pressed="false" hidden>Звук</button>
+  </div>
+</div>
+</template>
